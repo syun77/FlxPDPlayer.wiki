@@ -11,7 +11,8 @@
 
 ## 個人的なまとめ
 
-* FlxEmitterExtを使うと、パーティクルの初期速度と初期角度を設定できる
+* FlxEmitterExtを使うと、パーティクルの初期速度(distance)と初期角度(angle)を設定できる
+ * angleはラジアンであることに注意
 * Particle Designerはエミッタの動きは記述できない
 * FlxEmitter.makeParticles([テクスチャファイル], [パーティクルの最大数]) でエミッタの保持するパーティクルを生成できる
 * FlxEmitter.start()のFrequencyは、パーティクルの発射間隔秒。小さいほどたくさん発射される
