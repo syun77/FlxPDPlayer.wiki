@@ -8,3 +8,20 @@
 # FlxEmitter / FlxParticleに関する資料
 
 * [Flixel - FlxEmitter.start()の詳細](http://www40.atwiki.jp/spellbound/pages/1554.html)
+
+## 個人的なまとめ
+
+* FlxEmitterExtを使うと、パーティクルの初期速度と初期角度を設定できる
+* Particle Designerはエミッタの動きは記述できない
+* FlxEmitter.makeParticles([テクスチャファイル], [パーティクルの最大数]) でエミッタの保持するパーティクルを生成できる
+* FlxEmitter.start()のFrequencyは、パーティクルの発射間隔秒。小さいほどたくさん発射される
+ * Particle2dxにおけるEmissionRateは、1秒当たりのパーティクル発射数
+ * よって、Frequency = 1 / EmissionRate
+* Particle Designer上のY軸のプラスは上。HaxeFlixelはプラスが下
+ * そのため角度は上下逆となる(角度にマイナスを掛ければ上下反転できる)
+* 速度の単位は1秒当たりの移動ピクセル数。これはHaxeFlixelと同じ
+* 乱数の扱いは、Particle Designer上は、「基準値(base)±変動値(var)」
+ * HaxeFlixelは、min〜maxの範囲指定の乱数となる
+ * そのため、以下の変換処理が必要となる
+ * min = base - var
+ * max = base + var
