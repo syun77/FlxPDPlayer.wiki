@@ -1,4 +1,4 @@
-# Particle Designerの技術的な資料
+# Cocos2d-x / Particle Designerの技術的な資料
 
 * [[ cocos2d-x ] -パーティクル・システムを使用する①-](http://arit-clt.com/2014/05/07/cocos2d-x-パーティクル・システムを使用する①/)
 * [ParticleDesignerの使い方について](http://d.hatena.ne.jp/corrupt/20111204/1322927748)
@@ -6,6 +6,7 @@
 * [cocos2dのパーティクルの設定まとめ](http://nomadarian.com/archives/356)
 * [Particle2dx](http://particle2dx.com)
  * ParticleDesignerの機能をHTML5に移植したもの
+* [[CCParticleSystemの実装コード]]
 
 # FlxEmitter / FlxParticleに関する資料
 
