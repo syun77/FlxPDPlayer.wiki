@@ -1,3 +1,11 @@
+```
+ // ParticleSystem - MainLoop
+ void ParticleSystem::update(float dt)
+```
+
+より抜粋
+
+
 ```cpp
     // Mode A: gravity, direction, tangential accel & radial accel
     if (_emitterMode == Mode::GRAVITY)
